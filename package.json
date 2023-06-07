@@ -1,6 +1,6 @@
 {
   "name": "react-to-print",
-  "version": "2.14.12",
+  "version": "2.14.13",
   "description": "Print React components in the browser",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -8,10 +8,10 @@
     "lib"
   ],
   "scripts": {
-    "build": "NODE_ENV=production webpack --progress",
+    "build": "node init && NODE_ENV=production webpack --progress",
     "lint": "eslint src/**/*.{ts,tsx}",
     "prepare": "npm run build && husky install",
-    "start": "NODE_ENV=development webpack serve"
+    "start": "node init && NODE_ENV=development webpack serve"
   },
   "repository": {
     "type": "git",
